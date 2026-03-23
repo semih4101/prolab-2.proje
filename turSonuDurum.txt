@@ -1,0 +1,352 @@
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn3 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 30, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+Kullanıcı Skoru: 50, Bilgisayar Skoru: 40
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - Siha1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - KFS1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 80, Bilgisayar Skoru: 70
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 20, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Kullanıcı Skoru: 50, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 60, Bilgisayar Skoru: 50
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Siha1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 100, Bilgisayar Skoru: 80
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 0, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 20, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Kullanıcı Skoru: 50, Bilgisayar Skoru: 30
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Siha1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 70, Bilgisayar Skoru: 30
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - KFS1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Sida1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - KFS1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+Kullanıcı Skoru: 80, Bilgisayar Skoru: 60
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 30, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak3 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 20
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 20
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Sida1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+Kullanıcı Skoru: 20, Bilgisayar Skoru: 40
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak3 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 40, Bilgisayar Skoru: 70
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - Sida1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - KFS1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Ucak2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+Kullanıcı Skoru: 70, Bilgisayar Skoru: 110
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn3 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 0, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 20, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Kullanıcı Skoru: 40, Bilgisayar Skoru: 20
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - KFS1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 50, Bilgisayar Skoru: 50
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - KFS1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - KFS1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Siha1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+Kullanıcı Skoru: 80, Bilgisayar Skoru: 60
+---------------------------------------------------
+Tur: 1
+Kullanıcının Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs2 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 0, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 2
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn2 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 10, Bilgisayar Skoru: 0
+---------------------------------------------------
+Tur: 3
+Kullanıcının Seçtiği Kartlar:
+ - Firkateyn1 | Dayanıklılık: 15, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 15
+ - Obüs2 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 10, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 30, Bilgisayar Skoru: 10
+---------------------------------------------------
+Tur: 4
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Bilgisayarın Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Obüs1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 10
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 50, Bilgisayar Skoru: 40
+---------------------------------------------------
+Tur: 5
+Kullanıcının Seçtiği Kartlar:
+ - Ucak1 | Dayanıklılık: 5, Vuruş: 10, Ekstra Saldırı: 20
+ - Siha1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 15
+Bilgisayarın Seçtiği Kartlar:
+ - Obüs1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+ - Sida1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 20
+ - Firkateyn1 | Dayanıklılık: 0, Vuruş: 10, Ekstra Saldırı: 10
+Kullanıcı Skoru: 80, Bilgisayar Skoru: 60
+---------------------------------------------------
